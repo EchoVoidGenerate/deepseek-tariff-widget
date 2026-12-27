@@ -1,0 +1,20 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tariff-clock-blue" x1="8" y1="8" x2="27" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AB8F2" />
+      <stop offset="1" stop-color="#5279D8" />
+    </linearGradient>
+    <mask id="tariff-clock-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
+      <rect width="36" height="36" fill="#fff" />
+      <circle cx="26.5" cy="26.5" r="7.3" fill="#000" />
+    </mask>
+  </defs>
+  <g mask="url(#tariff-clock-gap)">
+    <circle cx="17.5" cy="17.5" r="10.5" stroke="url(#tariff-clock-blue)" stroke-width="2.6" />
+    <path d="M17.5 17.5V10.7" stroke="#5279D8" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M17.5 17.5H11.8" stroke="#5279D8" stroke-width="2.4" stroke-linecap="round" />
+    <circle cx="17.5" cy="17.5" r="1.7" fill="#5279D8" />
+  </g>
+  <circle cx="26.5" cy="26.5" r="5.8" fill="#3EA878" />
+  <path d="M26.5 23.6V29.3M26.5 29.3L24.1 26.9M26.5 29.3L28.9 26.9" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

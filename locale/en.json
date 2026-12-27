@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek tariff clock",
+    "description": "Floats in the bottom-right corner. Synchronises the Moscow timezone date, weekday, and clock with timeanddate.com, shows whether the DeepSeek API is currently cheap or expensive, counts down to the next switch, and draws a 24-hour Moscow timeline with green cheap hours, red peak hours labelled at their start and end, and a dot for now. Weekends are cheap all day. It estimates DSH spend over the last hour in yuan and shows the connected account balance. Peak hours are the official DeepSeek billing windows displayed in Moscow time: 04:00–07:00 and 09:00–13:00 on weekdays, excluding Chinese public holidays. Balance is shown in every non-zero wallet currency; the DSH estimate is marked partial when incomplete."
+  }
+}
